@@ -65,7 +65,7 @@ class WatermarkBuilder
                 'path' => $fileRelativePath,
                 'size' => $stat['size']
             ];
-            
+
             return $this->fileCache[$fileCacheKey];
         } catch (\Magento\Framework\Exception\FileSystemException $e) {
             ; // do nothing
