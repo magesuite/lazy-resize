@@ -1,5 +1,8 @@
 <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
         xsi:noNamespaceSchemaLocation="urn:magento:framework:Event/etc/events.xsd">
+    <event name="google_structured_data_product_image_url_before">
+        <observer name="register_image_file_size" instance="MageSuite\LazyResize\Observer\RegisterImageFileSize"/>
+    </event>
     <event name="core_app_init_current_store_after">
         <observer name="test_framework_regenerate_secret"
                   instance="MageSuite\LazyResize\Test\Integration\Observer\RegenerateSecret"/>
